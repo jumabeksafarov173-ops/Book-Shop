@@ -65,7 +65,7 @@ margin-top: 20px;
 .start{
   display: flex;
   /* gap: 50px; */
-  margin-top: 50px;
+  margin-top: 90px;
   justify-content: space-between;
   align-items: center;
   h6{
@@ -75,7 +75,7 @@ margin-top: 20px;
 .cards{
   display: flex;
   gap: 50px;
-  margin-top: 20px;
+  margin-top: 50px;
 }
 .card1{
   width: 148px;
@@ -95,22 +95,17 @@ margin-top: 20px;
   }
 }
 .new-books{
-  margin-top: 50px;
+  margin-top: 90px;
 }
 .reklama{
-  
-}
-.reka{
-  display: flex;
+   display: flex;
   justify-content: center;
-  gap: 50px;
+  gap: 70px;
   margin-top: 70px;
-  flex-direction: column;
-}
-.rek{
-  img{
+   img{
     width: 200px;
     height: 300px;
+    border-radius:9px ;
   }
   p{
     font-size: 15px;
@@ -118,8 +113,96 @@ margin-top: 20px;
     margin-top: 5px;
   }
 }
+.rek1{
+ margin-top: 50px;
+  
+}
+.rek3{
+    margin-top: 80px;
+  }
+#books{
+  margin-top: 70px;
+}
+.book-text{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.books{
+  gap: 30px;
+  display: flex;
+}
+.book{
+  img{
+    width: 200px;
+    height: 300px;
+  }
+}
+.about-us{
+  right: 1000px;
+  margin-top: 100px;
+.about{
+  display: flex;
+  gap: 50px;
+}
+p{
+  margin-top: 20px;
+  font-size: large;
+ 
+}
+  img{
+    width: 500px;
+    height: 500px;
+  }
+}
+.par{
+  gap: 100px;
+  margin-top: 100px;
+}
+.footer{
+  display: flex;
+  justify-content: center;
+  background-color: rgb(79, 67, 241);
+  gap: 70PX;
+  height: 200px;
+  /* margin-left: 70px; */
+  color: aliceblue;
+}
+.bigger{
+  margin-left: 70px;
+  h2{
+    margin-top: 50px;
+  }
+  h6{
+    margin-top: 10px;
+  }
+  button{
+    margin-top: 30px;
+    width: 400px;
+    height: 40px;
+    display: flex;
+    gap: 240px;
+    font-size: 15px;
+    align-items: center;
+    color: blueviolet;
+    p{
+      color: black;
+    }
+  }
+}
+.center{
+  margin-left: 60px;
+  gap: 60px;
+  h5{
+    margin-top: 50px;
+  }
+  p{
+    font-size: 10px;
+    margin-top: 10px;
+  }
+}
 
-@media (max-width: 500px) {
+@media (max-width: 580px) {
   svg {
     display: none;
   }
@@ -129,4 +212,115 @@ margin-top: 20px;
   .icon {
     display: block;
   }
+  .img{
+    h1{
+      font-size: 20px;
+    }
+    h6{
+      font-size: 10px;
+    }
+  }
+  .Genres{
+    h1{
+      font-size: 20px;
+    }
+    h6{
+      font-size: 10px;
+    }
+  }
+  .new-books{
+    h1{
+      font-size: 20px;
+    }
+    .reklama{
+      gap: 20px;
+    }
+    img{
+      width: 120px;
+      height: 190px;
+    }
+    h4{
+      font-size: 10px;
+    }
+    p{
+      font-size: 8px;
+    }
+   
+  }
+  .books{
+    h1{
+      font-size: 20px;
+  }
+  h6{
+    font-size: 10px;
+  }
+  img{
+    width: 120px;
+      height: 190px;
+  }
+ }
+    
+  .book{
+    h4{
+      font-size: 10px;
+    }
+    p{
+      font-size: 8px;
+    }
+  }
+    }
+  .cards{
+    gap: 10px;
+   .card1{
+    width: 88px;
+  height: 124px;
+/* padding: 20px;    */
+gap: 1px;
 }
+  img{
+    width: 60px;
+    height: 70px;
+ 
+  }
+  }
+  .about-us{
+    h1{
+      font-size: 20px;
+    }
+    img{
+      width: 300px;
+      height: 300px;
+    }
+    .par{margin-top: 10px;
+
+    }
+    p{
+      font-size: 11px;
+    }
+  }
+  .footer{
+    margin-top: 10px;
+    gap: 0px;
+    .bigger{
+      margin-top: -30px;
+     h2{
+       font-size: 20px;
+     }
+     h6{
+      font-size: 10px;
+     }
+     button{
+      font-size: 7px;
+      p{
+        font-size: 7px;
+      }
+      height: 20px;
+      width: 100px;
+     }
+    }
+    .center{
+      margin-top: -30px;
+      gap: 0px;
+    }
+  }
+  
